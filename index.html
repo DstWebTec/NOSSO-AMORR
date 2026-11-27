@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nosso_amor.py ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Container dos corações flutuantes -->
+    <div id="hearts-container"></div>
+
+    <div class="editor-window">
+        <!-- Barra superior estilo VS Code / Mac -->
+        <div class="window-header">
+            <div class="dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+            <span class="file-name">🌷 infinito.py — Carregando Nossos Momentos</span>
+        </div>
+
+        <div class="content">
+            <!-- Bloco estilo código Python -->
+            <div class="code-box">
+                <p><span class="keyword">COM AMOR,</span> My pertte Boy</B>, Felicidade, Futuro</p>
+                <p><span class="keyword"> DE BRANQUELO,</span> MY LOVE <span class="keyword">Te amoo</span> Algo lindo for you!</p>
+                <br>
+                <!-- ALTERE OS NOMES AQUI -->
+                <p><span class="var">CASAL</span> = <span class="string">"Jefersoon</span> e <span class="string">Thiagoo"</span></p>
+                <p><span class="var">STATUS</span> = <span class="string">"Apaixonados e Evoluindo Juntos ❤️"</span></p>
+                <p><span class="function">TIME</span><span class="string">"CALCULANDO OS MELHORES DIAS TOGETHER"</span></p>
+            </div>
+
+            <!-- Contador em tempo real -->
+            <div class="timer-section">
+                <h2>⏳ Tempo juntos:</h2>
+                <div id="contador" class="timer-grid">
+                    <div class="time-box"><span id="dias">0</span><small>Dias</small></div>
+                    <div class="time-box"><span id="horas">0</span><small>Horas</small></div>
+                    <div class="time-box"><span id="minutos">0</span><small>Min</small></div>
+                    <div class="time-box"><span id="segundos">0</span><small>Seg</small></div>
+                </div>
+            </div>
+
+            <!-- Galeria de Fotos -->
+            <div class="gallery-section">
+                <h2>📸 Nossos Momentos</h2>
+                <div class="photo-card">
+                    <img id="foto-atual" src="fotos/foto1.jpg" alt="Nossa foto">
+                    <p id="legenda-atual">O começo de tudo ✨</p>
+                </div>
+                <button class="btn-secondary" onclick="mudarFoto()">Próxima lembrança ➡️</button>
+            </div>
+<!-- Áudio que inicia ao clicar no botão -->
+            <audio id="musica-amor" src="musica.mp3" loop preload="auto"></audio>
+
+            <!-- Botão Interativo -->
+            <div class="action-section">
+
+                <button class="btn-love" onclick="enviarAmor()">▶️ JURA DE DEDINHOS? </button>
+                <div id="mensagem-secreta" class="hidden">
+                    <p class="output-line">&gt; EU_TE_AMO...</p>
+                    <p class="output-msg"> CE É O MEU 10/100; LET'S GET MARRIED? — Impossível medir o quanto eu amei te conhecer e continuar te conhecendo, você é muito especial para mim sempre saiba disso! 💖</p>
+                </div>
+            </div>
+    </div>
+
+            <!-- Cartõezinhos / Adesivos de juras (aparecem após o clique) -->
+            <div id="juras-laterais" class="juras-container hidden" aria-label="JURA DE DEDINHOS">
+                <div class="jura-card jura-1" tabindex="0">
+                    <span class="jura-pin">♉️</span>
+                    <p class="jura-texto">JURA DE DEDINHOS #1: sempre responder quando o dia ficar difícil.</p>
+                </div>
+
+                <div class="jura-card jura-2" tabindex="0">
+                    <span class="jura-pin">💞</span>
+                    <p class="jura-texto">JURA DE DEDINHOS #2: nunca faltar risada quando a gente se ver.</p>
+                </div>
+
+                <div class="jura-card jura-3" tabindex="0">
+                    <span class="jura-pin">💖</span>
+                    <p class="jura-texto">JURA DE DEDINHOS #3: crescer junto sem soltar a mão.</p>
+                </div>
+            </div>
+
+            <script src="script.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
