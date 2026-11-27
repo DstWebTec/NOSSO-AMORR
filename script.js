@@ -21,9 +21,9 @@ atualizarContador();
 
 // 2. GALERIA DE FOTOS (Personalize os caminhos e legendas)
 const fotos = [
-    { src: "fotos/foto1.jpg", legenda: "O começo de tudo ✨" },
-    { src: "fotos/foto2.jpg", legenda: "Um dos meus dias favoritos com você ❤️" },
-    { src: "fotos/foto3.jpg", legenda: "Que venham muitos outros momentos!" }
+    { src: "foto1.jpg", legenda: "O começo de tudo ✨" },
+    { src: "foto2.jpg", legenda: "Um dos meus dias favoritos com você ❤️" },
+    { src: "foto3.jpg", legenda: "Que venham muitos outros momentos!" }
 ];
 
 let indiceAtual = 0;
